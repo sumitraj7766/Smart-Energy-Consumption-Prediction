@@ -147,7 +147,7 @@ The Streamlit application allows users to:
 - Generate energy consumption predictions.
 - View predicted energy consumption in kWh.
 
-**Live Demo:** Add your Streamlit deployment URL here.
+**Live Demo:** [Add your Streamlit deployment URL here.](https://sumitraj7766-smart-energy-consumption-prediction-app-mkegdo.streamlit.app/)
 
 ## Limitations
 
