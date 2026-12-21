@@ -1,0 +1,87 @@
+{
+    "feature_columns": [
+        "Temperature",
+        "Humidity",
+        "SquareFootage",
+        "Occupancy",
+        "HVACUsage",
+        "LightingUsage",
+        "RenewableEnergy",
+        "DayOfWeek",
+        "Holiday",
+        "Hour_sin",
+        "Hour_cos",
+        "Month_sin",
+        "Month_cos"
+    ],
+    "numeric": {
+        "Temperature": {
+            "median": 24.75549695494568,
+            "min": 20.00756508361767,
+            "max": 29.99258027185114
+        },
+        "Humidity": {
+            "median": 46.073533463143136,
+            "min": 30.01597450346074,
+            "max": 59.96908490414602
+        },
+        "SquareFootage": {
+            "median": 1512.6050955658886,
+            "min": 1000.5126606747408,
+            "max": 1999.7509809131968
+        },
+        "Occupancy": {
+            "median": 5.0,
+            "min": 0.0,
+            "max": 9.0
+        },
+        "RenewableEnergy": {
+            "median": 14.80916836793632,
+            "min": 0.0066421051905973,
+            "max": 29.96532733777335
+        },
+        "Hour_sin": {
+            "median": 1.2246467991473532e-16,
+            "min": -1.0,
+            "max": 1.0
+        },
+        "Hour_cos": {
+            "median": 6.123233995736766e-17,
+            "min": -1.0,
+            "max": 1.0
+        },
+        "Month_sin": {
+            "median": 0.49999999999999994,
+            "min": 0.49999999999999994,
+            "max": 0.8660254037844386
+        },
+        "Month_cos": {
+            "median": 0.8660254037844387,
+            "min": 0.5000000000000001,
+            "max": 0.8660254037844387
+        }
+    },
+    "categorical": {
+        "HVACUsage": [
+            "On",
+            "Off"
+        ],
+        "LightingUsage": [
+            "Off",
+            "On"
+        ],
+        "DayOfWeek": [
+            "Monday",
+            "Saturday",
+            "Sunday",
+            "Wednesday",
+            "Friday",
+            "Thursday",
+            "Tuesday"
+        ],
+        "Holiday": [
+            "No",
+            "Yes"
+        ]
+    }
+}
